@@ -28,5 +28,7 @@ Ray Bradbury använde sig av väldigt många liknelser och metaforer när han sk
 Otto Bäckström
 
 Bradbury, Ray, Fahrenheit 451, [Ny utg.], Norstedt, Stockholm, 2013; 100
+
 Wikipedia, censorship in North Korea, 2017
+
 Wikipedia, nuclear arms race, 2017

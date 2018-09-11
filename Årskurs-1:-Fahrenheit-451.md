@@ -1,4 +1,3 @@
-# Fahrenheit 451
 Boken Fahrenheit 451 var skriven av Ray Bradbury i USA 1953 och gavs ut på svenska 1958. Storyn utspelar sig i framtiden då staten har förbjudit befolkningen att läsa böcker. Detta upprätthålls med hjälp av en brandkårsstyrka vid namn Fahrenheit 451, namnet på kåren är densamma som temperaturen som papper självantänder vid. Fahrenheit 451 är skriven i en dystopisk framtid, men man kan se tydligt hur nutida problem som censur, krig och den vardagliga människans sätt att tänka.
 
 En kväll på väg hem från sitt jobb på Fahrenheit 451 möter Montag en tonårig flicka vid namn Clarisse. Han ser henne som något unikt och hon börjar väcka nya tankar i honom. När han väl kommer hem överraskar hans fru honom med att ha överdoserat på sömntabletter. Hon klarar sig dock men behöver få magen tömd. Hon åker inte in till doktorn men i stället kommer en grupp människor med en slang hem till henne som Montag tycker ser ut som mekaniker.
